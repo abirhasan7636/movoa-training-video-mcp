@@ -1,0 +1,11 @@
+{
+  "name": "movoa-training-video-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and SOP-to-shot video planner for Movoa AI training videos with native audio.",
+  "mcpServers": {
+    "movoa-training-video": {
+      "command": "node",
+      "args": ["${extensionPath}/bin/cli.mjs", "serve"]
+    }
+  }
+}

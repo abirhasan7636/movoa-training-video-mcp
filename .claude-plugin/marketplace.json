@@ -1,0 +1,14 @@
+{
+  "name": "movoa-training-video-marketplace",
+  "owner": {
+    "name": "abirhasan7636"
+  },
+  "plugins": [
+    {
+      "name": "movoa-training-video-mcp",
+      "source": "./",
+      "description": "SOP-to-shot AI training video planner and Movoa MCP server.",
+      "version": "1.0.0"
+    }
+  ]
+}

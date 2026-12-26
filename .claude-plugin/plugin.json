@@ -1,0 +1,16 @@
+{
+  "name": "movoa-training-video-mcp",
+  "version": "1.0.0",
+  "description": "SOP-to-shot training video blueprint planner, voiceover timing linter, and Movoa MCP bridge.",
+  "author": {
+    "name": "abirhasan7636",
+    "url": "https://movoa.ai/video/ai-training-video-generator"
+  },
+  "license": "MIT",
+  "mcpServers": {
+    "movoa-training-video": {
+      "command": "node",
+      "args": ["bin/cli.mjs", "serve"]
+    }
+  }
+}

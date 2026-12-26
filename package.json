@@ -1,0 +1,31 @@
+{
+  "name": "movoa-training-video-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js MCP server, Agent Skill, and SOP-to-shot video planner for Movoa AI training video workflows.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://movoa.ai/video/ai-training-video-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abirhasan7636/movoa-training-video-mcp"
+  },
+  "bin": {
+    "movoa-training-mcp": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node bin/cli.mjs serve"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-video",
+    "training-video",
+    "sop",
+    "agent-skill",
+    "movoa"
+  ]
+}
